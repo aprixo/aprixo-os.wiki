@@ -6,7 +6,9 @@ We will provide the documentation in this wiki as soon as possible.
 
 ____
 
-# Quickstart guide
+Legal notice:
 
-# Installation Documentation
+aprixo (r) is a registered trademark of osite network GmbH Cologne.
+All rights reserved.
 
+The use of the trademark is authorized by Hilmar Omran.
